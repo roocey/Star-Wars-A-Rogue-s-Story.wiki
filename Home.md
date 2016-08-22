@@ -22,6 +22,14 @@ Force is the player's overall connection to the Force. A higher Force score will
 
 Strength represents the player's ability to exploit targets and deal bonus damage. Strength can be thought of as critical strike chance. If the player has a Strength score of 60%, there is a 60% chance they will add one die to their damage roll. For example, if the player normally deals 1d8 damage, they will deal 2d8 damage 60% of the time.
 
+### Challenge rating
+
+Because the game isn't strictly linear there is a compelling need to ensure that some degree of challenge is maintained. The map generator will likely use a challenge rating system to determine the appropriate type and number of enemies to place.
+
+A possible formula for challenge rating: (player_level + dungeon_floor + planetary_bonus)/2. Player level is literally just the player's character level. The "dungeon floor" is how many levels of the current planet the player has done. The planetary bonus can be thought of as a subcategory of the dungeon floor that is meant for more challenging planets. For example, a planet that unlocks at player level 10 might have a planetary bonus value of 10.
+
+A level 6 player entering the 4th floor of a planet with a planetary bonus of 2 would encounter a challenge rating of 6 ([6+4+2]/2). That challenge rating will inform the map maker what types of enemies to spawn, how many to spawn, what the average quality of the loot should be, and what kind of "interesting" objects to spawn.
+
 ### Character creation
 
 The current goal is to allow the player to select between 5 different species and 5 different professions.
