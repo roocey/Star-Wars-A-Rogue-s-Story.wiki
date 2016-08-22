@@ -1,0 +1,50 @@
+Welcome to the Star Wars: A Rogue's Story wiki!
+
+The primary purpose of this wiki is provide a simplistic roadmap for development before 1.0 release. 
+
+Please note that this page is still under construction and is nowhere near completion.
+
+## Content
+
+### Attributes
+
+The player will have five attributes: Agility (AGI), Constitution (CON), Dexterity (DEX), Force (FOR), and Strength (STR).
+
+Attributes will be represented on a percentage scale that typically ranges from 0 to 100%. Certain status effects may cause attributes to fall below 0% (but never below -100%).
+
+Agility will represent the majority of the player's ability to avoid incoming. An AGI score of 35% is roughly equivalent to a 35% chance to dodge an incoming attack or Force power. 
+
+Constitution will allow the player to earn more hit points from leveling up (+1 per 20% [+5 per level @ 100%]) and increase their rate of regeneration. A player with 0% CON will regenerate 1% of their HP per turn. A player with 100% CON will regenerate 2% of their HP per turn.
+
+Dexterity makes up a part of the player's to-hit score. By default, both the player and their foes have a 60% chance to hit. Dexterity is added to this chance and the target's ability to dodge is subtracted from it.
+
+Force is the player's overall connection to the Force. A higher Force score will grant the player more Force points (FP), FP regeneration, and Force power success rate. Force will also give the player a chance to sense enemies that aren't in sight (Force sense).
+
+Strength represents the player's ability to exploit targets and deal bonus damage. Strength can be thought of as critical strike chance. If the player has a Strength score of 60%, there is a 60% chance they will add one die to their damage roll. For example, if the player normally deals 1d8 damage, they will deal 2d8 damage 60% of the time.
+
+### Character creation
+
+The current goal is to allow the player to select between 7 different species and 7 different professions.
+
+Species and professions will provide the player with unique combinations of attributes, feats, and skill accessibility. 
+
+### Galaxy
+
+The player should be able to find spaceports on the individual levels of planets that allow them to travel to other planets.
+
+Planets will be added to the spaceport menu as the player advances in level. 
+
+Traveling between planets should cost credits. More challenging planets should cost more credits and require the player to be a higher level before appearing in the spaceport menu.
+
+### Planets
+
+The game represents "dungeons" as planets. The individual "floors" of a planet are similar to a traditional Roguelike dungeon.
+
+Every planet should have their own unique terrain features. For example, Hoth has large piles of snow that block the player's vision. These piles of snow can be destroyed via movement. Other possible examples of unique terrain include water, ice, lava, wind, poisonous gas (e.g., Bespin), or crystal formations.
+
+Every planet should have its own pool of unique content. This includes unique items and enemies. It also includes more thematic ideas. For example, the player might be able to discover a special floor on Tatooine that represents Jabba's Palace.
+
+
+
+
+
