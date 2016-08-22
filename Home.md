@@ -44,6 +44,26 @@ Every planet should have their own unique terrain features. For example, Hoth ha
 
 Every planet should have its own pool of unique content. This includes unique items and enemies. It also includes more thematic ideas. For example, the player might be able to discover a special floor on Tatooine that represents Jabba's Palace.
 
+### Skills
+
+Skills represent a player's ability to do some specific things, typically within a category of tools (although not always). There are some generic skills - like "Dodging" - but there will likely be more narrow skills such as "1H Melee".
+
+Skill design is incomplete at best, but below is an example of what a skill might look like.
+
+1H Melee
+* Unskilled: -10 accuracy
+* Novice: no particular bonuses or penalties
+* Adept: +3 accuracy & +1 damage
+* Expert: +6 accuracy, +2 damage, and +1 blows per round
+* Master: +9 accuracy, +3 damage, and +2 blows per round
+
+Most players will start Unskilled or Novice in every skill, depending on the player's profession. The player's profession will also determine the maximum attainable rating in a skill. For example, a melee-focused profession might allow the player to Master 1H Melee, but a ranged-focused one would likely cap out at Novice or Adept. 
+
+All professions can obtain at least Novice ranking in every skill.
+
+The exact method of advancing skills is not yet decided, but it will very likely be tied to the player's experience level. There should be no "level 1 masters". Master and even Expert should feel like real, strategic investments while the earlier ranks will be much more casually available. 
+
+
 
 
 
