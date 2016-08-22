@@ -52,7 +52,7 @@ Skill design is incomplete at best, but below is an example of what a skill migh
 
 1H Melee
 * Unskilled: -10 accuracy
-* Novice: no particular bonuses or penalties
+* Novice: no bonuses or penalties
 * Adept: +3 accuracy & +1 damage
 * Expert: +6 accuracy, +2 damage, and +1 blows per round
 * Master: +9 accuracy, +3 damage, and +2 blows per round
