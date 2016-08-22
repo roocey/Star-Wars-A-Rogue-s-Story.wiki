@@ -30,6 +30,8 @@ A possible formula for challenge rating: (player_level + dungeon_floor + planeta
 
 A level 6 player entering the 4th floor of a planet with a planetary bonus of 2 would encounter a challenge rating of 6 ([6+4+2]/2). That challenge rating will inform the map maker what types of enemies to spawn, how many to spawn, what the average quality of the loot should be, and what kind of "interesting" objects to spawn.
 
+Note that the challenge rating system will try to keep the challenge varied. For example, a level 8 player still on the starting planet is likely to encounter a great number of very weak enemies. If that same player traveled to a planet meant for level 10 players, they would encounter a smaller number of difficult enemies.
+
 ### Character creation
 
 The current goal is to allow the player to select between 5 different species and 5 different professions.
