@@ -1,7 +1,5 @@
 Welcome to the Star Wars: A Rogue's Story wiki!
 
-The primary purpose of this wiki is provide a simplistic roadmap for development before 1.0 release. 
-
 Please note that this page is still under construction and is nowhere near completion.
 
 ## Content
