@@ -4,6 +4,13 @@ The main purpose of this wiki is to outline feature goals that need to be met be
 
 Please note that this page is still under construction and is nowhere near completion.
 
+* [Attributes](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#attributes)
+* [Challenge rating](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#challenge-rating)
+* [Character creation](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#character-creation)
+* [Galaxy](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#galaxy)
+* [Planets](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#planets)
+* [Skills](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#skills)
+
 ## Content
 
 ### Attributes
