@@ -24,7 +24,7 @@ Strength represents the player's ability to exploit targets and deal bonus damag
 
 ### Character creation
 
-The current goal is to allow the player to select between 7 different species and 7 different professions.
+The current goal is to allow the player to select between 5 different species and 5 different professions.
 
 Species and professions will provide the player with unique combinations of attributes, feats, and skill accessibility. 
 
