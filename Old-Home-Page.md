@@ -10,12 +10,12 @@ Please note that this page is still under construction and is nowhere near compl
 
 Content here is listed alphabetically.
 
-* [Attributes](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#attributes)
-* [Challenge rating](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#challenge-rating)
-* [Character creation](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#character-creation)
-* [Galaxy](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#galaxy)
-* [Planets](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#planets)
-* [Skills](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#skills)
+* [Attributes](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki/Old-Home-Page#attributes)
+* [Challenge rating](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki/Old-Home-Page#challenge-rating)
+* [Character creation](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki/Old-Home-Page#character-creation)
+* [Galaxy](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki/Old-Home-Page#galaxy)
+* [Planets](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki/Old-Home-Page#planets)
+* [Skills](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki/Old-Home-Page#skills)
 
 ## Content
 
