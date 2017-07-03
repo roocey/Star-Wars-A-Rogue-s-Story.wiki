@@ -11,3 +11,12 @@ There are 3 pages on this wiki:
 Please note that this page is still under construction and is nowhere near completion.
 
 ## Premise
+
+Star Wars: A Rogue's Story is framed by the idea of it being a Jedi training simulator. The player is playing a recently promoted Jedi Knight using the simulator to further his knowledge and training. The simulator frame is used to explain why the game features a wide variety of environments and why it is structured as a fairly traditional Roguelike dungeon. The player character is capable of advancing along two different paths: permanent and temporary. 
+
+Permanent upgrades persist through death or failure, allowing the player to unlock new playstyles (classes [Jedi specializations]), lightsaber components (different types of hilts, crystals, and focusing lenses), Force powers (e.g., Force pull), and passive enhancements (Meditation, regeneration, etc). 
+
+Temporary upgrades only exist for a "run". A run is defined as from the time the player presses "Start simulation" and ends at the time when the player character dies, fails through some other manner, or wins. Temporary upgrades include things like the content of the player character's inventory, the score of the PC's attributes as determined by special collectible items, and the set of Force powers available to the player on that run.
+
+
+
