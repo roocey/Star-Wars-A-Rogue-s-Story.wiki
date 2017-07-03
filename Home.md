@@ -18,5 +18,8 @@ Permanent upgrades persist through death or failure, allowing the player to unlo
 
 Temporary upgrades only exist for a "run". A run is defined as from the time the player presses "Start simulation" and ends at the time when the player character dies, fails through some other manner, or wins. Temporary upgrades include things like the content of the player character's inventory, the score of the PC's attributes as determined by special collectible items, and the set of Force powers available to the player on that run.
 
+## Attributes
 
+Star Wars: A Rogue's Story has three attributes that heavily influence how the game is played. The attributes are, alphabetically, Constitution (CON), Strength (STR), and Wisdom (WIS). 
 
+Each point of an attribute beyond its initial point, 1, increases the corresponding effects, multiplicatively, by 25% (1.25). Because attributes are currently capped at 9, this gives an effective maximum multiplier of ~6x (5.96x ['1.25^8'])
