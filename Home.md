@@ -38,7 +38,13 @@ The lightsaber is a highly effective tool no matter how the player chooses to cu
 
 Force sense allows the player character to see an outline of every floor of the simulation (dungeon). This allows the player a greater sense of agency when it comes to planning out their route for tackling the floor. While this power is great, it does have its limits: the player character's Force sense will not reveal the positions of enemies, items, or the staircase to the next floor.
 
-Jedi agility allows the player character to roll through an enemy or, if that is not possible (the enemy is adjacent to a wall and the player would roll into the wall), swap positions with an enemy. This allows the player to have a greater involvement with tactical positioning despite limited access to ranged weapons and escape tools. In addition, Jedi agility enables the player character to _lunge_ at an enemy, stepping up to 1 tile and attacking a foe (@.o -> .@o). This reduces the need for excessive turn wasting and rewards a more calculatedly aggressive style of play. 
+Jedi agility allows the player character to roll through an enemy or, if that is not possible (the enemy is adjacent to a wall and the player would roll into the wall), swap positions with an enemy. This allows the player to have a greater involvement with tactical positioning despite limited access to ranged weapons and escape tools. In addition, Jedi agility enables the player character to _lunge_ at an enemy, stepping up to 1 tile and attacking a foe. This reduces the need for excessive turn wasting and rewards a more calculatedly aggressive style of play. Demonstrations of all three Jedi agility techniques are below.
+
+In the following demonstrations, "@" is the player, "." is an empty ground tile, and "o" is a generic enemy.
+
+* Roll-through: (@o.) -> (.o@)
+* Swap: (@o) -> (o@)
+* Lunge: (@.o) -> (.@o)
 
 ## Combos
 
