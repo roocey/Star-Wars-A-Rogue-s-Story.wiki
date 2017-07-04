@@ -10,6 +10,10 @@ There are 3 pages on this wiki:
 
 Please note that this page is still under construction and is nowhere near completion.
 
+Table of Contents
+
+1. [Premise](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#premise)
+
 ## Premise
 
 Star Wars: A Rogue's Story is framed by the idea of it being a Jedi training simulator. The player is playing a recently promoted Jedi Knight using the simulator to further his knowledge and training. The simulator frame is used to explain why the game features a wide variety of environments and why it is structured as a fairly traditional Roguelike dungeon. The player character is capable of advancing along two different paths: permanent and temporary. 
