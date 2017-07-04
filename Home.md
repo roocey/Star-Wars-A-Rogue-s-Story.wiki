@@ -13,6 +13,7 @@ Please note that this page is still under construction and is nowhere near compl
 Table of Contents
 
 1. [Premise](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#premise)
+2. [Attributes](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#attributes)
 
 ## Premise
 
