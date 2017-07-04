@@ -29,3 +29,11 @@ Constitution influences the player character's maximum hit points. In addition, 
 Strength influences the player character's damage dealt with lightsaber attacks, jump attacks, and effectively all damage that isn't a Force power. If a lightsaber's components allow it to deal 2d6 damage then it will deal an average of 7 damage per swing with a Strength of 1. With a Strength of 9, this is effectively raised to ~42 (41.72).
 
 Wisdom influences the player character's willpower and overall connection with the Force. The player begins with 50 will points and can reach a theoretical maximum of ~300 (298.02). Wisdom increases the damage done by applicable Force powers in exactly the same manner as Strength changes lightsaber damage. In addition, Wisdom can increase the utility of certain Force powers. For example, if Force push normally moves a target 2 tiles away, a PC with 9 Wisdom will push the target back ~12 (11.92) tiles back.
+
+## Innate powers
+
+The player character is at, a bare minimum, a Jedi Knight. This comes with several built-in advantages when it comes to tackling the simulation. The player character always wields a lightsaber, a powerful and customizable tool & weapon. Beyond that, the player character possesses two innate Force abilities that do not require permanent or temporary unlocking: Force sense and Jedi agility. 
+
+Force sense allows the player character to see an outline of every floor of the simulation (dungeon). This allows the player a greater sense of agency when it comes to planning out their route for tackling the floor. While this power is great, it does have its limits: the player character's Force sense will not reveal the positions of enemies, items, or the staircase to the next floor.
+
+Jedi agility allows the player character to roll through an enemy or, if that is not possible (the enemy is adjacent to a wall and the player would roll into the wall), swap positions with an enemy. This allows the player to have a greater involvement with tactical positioning despite limited access to ranged weapons and escape tools.
