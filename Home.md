@@ -32,7 +32,9 @@ Wisdom influences the player character's willpower and overall connection with t
 
 ## Innate powers
 
-The player character is at, a bare minimum, a Jedi Knight. This comes with several built-in advantages when it comes to tackling the simulation. The player character always wields a lightsaber, a powerful and customizable tool & weapon. Beyond that, the player character possesses two innate Force abilities that do not require permanent or temporary unlocking: Force sense and Jedi agility. 
+The player character is at, a bare minimum, a Jedi Knight. This comes with several built-in advantages when it comes to tackling the simulation. The player character always wields a lightsaber, a powerful and customizable tool & weapon. Beyond that, the player character possesses two innate Force abilities that do not require permanent or temporary unlocking: Force sense and Jedi agility.
+
+The lightsaber is a highly effective tool no matter how the player chooses to customize it. It can swiftly dispatch foes and destructible objects alike. The lightsaber itself is a permanent piece of equipment that can't be unequipped, but its pieces may be changed or upgraded. Lightsaber components include: the crystal, the focusing lens, and the hilt. The crystal determines what attributes is enhanced by the lightsaber. The focusing lens grants the lightsaber a flat, non-random damage bonus based on its rank (+1 to +5) and adds an effect that has a random chance of occurring (e.g., bleeding, stunning). The hilt modifies the core functionality of the lightsaber. Many of the hilt modifications depend upon the game's combo system, which is detailed more below. 
 
 Force sense allows the player character to see an outline of every floor of the simulation (dungeon). This allows the player a greater sense of agency when it comes to planning out their route for tackling the floor. While this power is great, it does have its limits: the player character's Force sense will not reveal the positions of enemies, items, or the staircase to the next floor.
 
