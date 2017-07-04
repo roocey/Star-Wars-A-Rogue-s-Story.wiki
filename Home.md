@@ -14,6 +14,9 @@ Table of Contents
 
 1. [Premise](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#premise)
 2. [Attributes](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#attributes)
+3. [Innate powers](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#innate-powers)
+4. [Combos](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#combos)
+5. [Taking damage](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#taking-damage)
 
 ## Premise
 
