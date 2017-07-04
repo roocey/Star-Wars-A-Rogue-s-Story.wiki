@@ -39,3 +39,16 @@ The lightsaber is a highly effective tool no matter how the player chooses to cu
 Force sense allows the player character to see an outline of every floor of the simulation (dungeon). This allows the player a greater sense of agency when it comes to planning out their route for tackling the floor. While this power is great, it does have its limits: the player character's Force sense will not reveal the positions of enemies, items, or the staircase to the next floor.
 
 Jedi agility allows the player character to roll through an enemy or, if that is not possible (the enemy is adjacent to a wall and the player would roll into the wall), swap positions with an enemy. This allows the player to have a greater involvement with tactical positioning despite limited access to ranged weapons and escape tools.
+
+## Combos
+
+The player character is capable of performing combos when fighting in melee combat with their lightsaber. By default, a lightsaber deals 1d6+0 damage and has 3 combo "steps". Each step of the combo advances the number of die used by 1. Moving or using a Force power will reset the player character's combo back to the first step. Utilizing Jedi agility will not reset the player character's combo progress. In addition, finishing a combo will start a new combo at the first step.
+
+1. On the first swing in combat, the lightsaber will deal 1d6+0 damage.
+2. On the second swing in combat, the lightsaber will deal 2d6+0 damage.
+3. On the third swing in combat, the lightsaber will deal 3d6+0 damage.
+4. On the fourth swing in combat, the lightsaber will deal 1d6+0 damage.
+
+Different types of lightsaber hilts will modify the behavior of combos. For example, the _shoto hilt_ will change the player character's damage range from 1d6 to 1d8, but will reduce the number of combo steps to 2 (1d8, 2d8). The _cross hilt_ will change the combo damage progress to (1d6+2, 2d6+0, 3d6-2). The _double-bladed hilt_ will reduce the player character's damage range to 1d4, but increase the number of combo steps to 5! (1d4, 2d4, 3d4, 4d4, 5d4).
+
+Combos are meant to be an effective replacement for missing as a player, which is generally a frustrating experience that lacks agency beyond simply stacking a to-hit stat. Combos reward the player for starting combat in a smart location and using Jedi agility to avoid getting surrounded. Combos penalize players for being overly evasive or for trying to "kite" foes, while also adding an additional cost to focusing on Force powers. 
