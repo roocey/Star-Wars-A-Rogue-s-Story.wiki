@@ -18,7 +18,7 @@ Table of Contents
 4. [Combos](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#combos)
 5. [Taking damage](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#taking-damage)
 6. [Cursed items](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#cursed-items)
-7. [The Dark Side]((https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#the-dark-side)
+7. [The Dark Side](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#the-dark-side)
 
 ## Premise
 
