@@ -104,8 +104,8 @@ Misconducts (dark side actions) include the following:
 Each one of those is generally an advantageous action to take at the time, but is not particularly Jedi-like. Each misconduct will cause the player to gain a point of aggravation. One point of aggravation is forgiven at the start of each floor. Beyond that, however, is dangerous territory.
 
 For each point of aggravation the player has after subtracting one at the start of a floor, two things happen:
-*All foes on the floor gain Xd6 turns of tracking against the PC, where X is the aggravation score
-*1dX additional foes are spawned on the floor, where X is the aggravation score
+* All foes on the floor gain Xd6 turns of tracking against the PC, where X is the aggravation score
+* 1dX additional foes are spawned on the floor, where X is the aggravation score
 
 All enemies will find excessive Dark side users faster _and_ there will be more enemies. This is representative of the addictive nature of the Dark side: the player will quickly be put into a position where they will most likely have to take more dark actions to survive floors with a high aggravation score. 
 
