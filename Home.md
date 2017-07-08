@@ -17,6 +17,8 @@ Table of Contents
 3. [Innate powers](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#innate-powers)
 4. [Combos](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#combos)
 5. [Taking damage](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#taking-damage)
+6. [Cursed items](https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#cursed-items)
+7. [The Dark Side]((https://github.com/roocey/Star-Wars-A-Rogue-s-Story/wiki#the-dark-side)
 
 ## Premise
 
@@ -80,3 +82,30 @@ Despite these many advantages, the player character ultimately has the deck stac
 The player character has a default chance to dodge & parry of 5%. A +1 robe provides a +5% chance to dodge, while a +5 robe provides a +25% chance to dodge. A +1 hilt provides a +5% chance to parry, a +5 hilt provides a +25% chance to parry. The maximum attainable dodge score is to have a +5 robe and be actively moving - this will leave the PC with a 70% chance to dodge ranged attacks. The maximum attainable parry score is to have a +5 hilt and be standing still - this will leave the PC with a 30% chance to parry melee attacks. 
 
 Having both a +5 robe and a +5 hilt will effectively reduce the average damage taken per round against melee attacks by 51%. Having a +5 robe and being on the move will effectively reduce the average damage taken per round against ranged attacks by 70%. 
+
+## Cursed items
+
+It is tradition in Roguelikes for cursed items to be a double negative: they're not only worse than normal items, but they're also a pain to get out of your inventory. In Star Wars: A Rogue's Story, cursed items are a gamble. 
+
+Cursed equipment is generated with +1 to the current enchantment roll. For example, let's say equipment dropping on the PC's current floor would normally roll between +3 and +5 (inclusively). A cursed item on that floor would roll between +4 and +6 (inclusively). What's the trade-off? Two things: the player can't unequip that item until the start of the next floor and it is considered to be gambling with a power beyond the player character's understanding. Thus, they incur a dark side penalty. More on that later.
+
+Cursed items will be marked with a distinctive red background color. Note that background colors are rarely used outside of this purpose so it will be easy to tell when an item is cursed. However, the player is not permitted to know the precise enchantment level of the item or exactly what type of item it is. A player would see "a cursed hilt", not "a cursed double-bladed hilt". 
+
+## The Dark Side
+
+The Dark Side is a big part of Star Wars lore and it explains why Jedi tread a narrow path. The player character is no exception. Dark side abilities and advantages are universally valuable in the moment, but they have long-term consequences - especially if the player chooses to rely too much on the dark side too quickly. As a general rule of thumb, the player can get away with one misconduct per floor, but any more will start to have serious consequences. 
+
+Misconducts (dark side actions) include the following: 
+* Equipping a cursed item (+1)
+* Attacking an unconscious foe (+1)
+* Killing an unconscious foe (+1, effectively +2 because of the above)
+* Using a Dark Force power (+1)
+
+Each one of those is generally an advantageous action to take at the time, but is not particularly Jedi-like. Each misconduct will cause the player to gain a point of aggravation. One point of aggravation is forgiven at the start of each floor. Beyond that, however, is dangerous territory.
+
+For each point of aggravation the player has after subtracting one at the start of a floor, two things happen:
+*All foes on the floor gain Xd6 turns of tracking against the PC, where X is the aggravation score
+*1dX additional foes are spawned on the floor, where X is the aggravation score
+
+All enemies will find excessive Dark side users faster _and_ there will be more enemies. This is representative of the addictive nature of the Dark side: the player will quickly be put into a position where they will most likely have to take more dark actions to survive floors with a high aggravation score. 
+
